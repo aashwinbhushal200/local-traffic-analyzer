@@ -1,0 +1,8 @@
+opencv-python==4.8.1.78
+torch==2.1.2
+torchvision==0.16.2
+ultralytics==8.0.207
+easyocr==1.7.0
+transformers==4.35.2
+Pillow==10.1.0
+numpy==1.24.3
